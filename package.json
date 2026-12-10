@@ -1,0 +1,20 @@
+{
+  "name": "starstoreng-chord-agent",
+  "version": "1.0.0",
+  "description": "StarStoreNG WhatsApp AI Order Desk on Chord - TypeScript MCP Streamable HTTP server with Paystack Test Mode checkout & 'Payment validates order' verification.",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "typecheck": "tsc --noEmit",
+    "start": "npm run build && node dist/src/local-server.js",
+    "test": "npm run build && node --test dist/tests/*.test.js",
+    "zip-skill": "cd skill && zip -r ../starstoreng-order-desk.zip starstoreng-order-desk -x '*.DS_Store'"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.7.2"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
